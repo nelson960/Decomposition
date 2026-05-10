@@ -1,0 +1,9 @@
+torch
+torchvision
+jupyterlab
+matplotlib
+plotly
+einops
+tqdm
+kornia
+pandas
